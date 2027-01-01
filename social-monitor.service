@@ -1,0 +1,15 @@
+[Unit]
+Description=Local review monitor (example user service)
+After=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=%h/review-monitor
+ExecStart=%h/review-monitor/.venv/bin/python %h/review-monitor/social_monitor.py --notify
+EnvironmentFile=%h/.config/review-monitor/monitor.env
+Restart=on-failure
+RestartSec=30
+Environment=PYTHONUNBUFFERED=1
+
+[Install]
+WantedBy=default.target

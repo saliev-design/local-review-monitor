@@ -1,0 +1,16 @@
+.env
+*.env
+*.key
+*.pem
+*.p12
+*.log
+cookies*
+profile/
+profiles/
+config.json
+state*.json
+social_monitor_state.json
+*.tmp
+__pycache__/
+.venv/
+venv/

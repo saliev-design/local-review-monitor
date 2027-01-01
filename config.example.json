@@ -1,0 +1,19 @@
+{
+  "poll_seconds": 3600,
+  "model": "gemma4:26b",
+  "ollama_url": "http://127.0.0.1:11434/api/chat",
+  "targets": [
+    {
+      "platform": "2ГИС",
+      "organization": "Example business A",
+      "cdp": "http://127.0.0.1:9222",
+      "url": "https://example.invalid/reviews"
+    },
+    {
+      "platform": "Яндекс",
+      "organization": "Example business B",
+      "cdp": "http://127.0.0.1:9223",
+      "url": "https://example.invalid/reviews"
+    }
+  ]
+}
